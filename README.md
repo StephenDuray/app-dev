@@ -1,2 +1,8 @@
 # app-dev
-My First Repository
+{
+"firstname" : "Stephen";
+"lastname" : "Duray";
+"age" : 23 
+"favMovie" : "Pandora"
+
+}
